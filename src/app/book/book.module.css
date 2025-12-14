@@ -1,0 +1,76 @@
+.bookPage {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: #333;
+}
+
+.bookPage h1 {
+  font-size: 2.2rem;
+  color: #0070f3;
+  margin-bottom: 20px;
+}
+
+.bookContent {
+  display: flex;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+.bookImage {
+  flex-shrink: 0;
+  width: 250px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.bookDetails p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.bookDetails strong {
+  color: #0070f3;
+  font-weight: 600;
+}
+
+.excerpt {
+  margin-top: 20px;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-left: 4px solid #0070f3;
+  border-radius: 4px;
+  font-style: italic;
+  color: #555;
+}
+
+.backLink {
+  display: inline-block;
+  margin-top: 40px;
+  color: #0070f3;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.backLink:hover {
+  color: #005bb5;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+  .bookContent {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .bookImage {
+    width: 100%;
+    height: auto;
+    max-height: 300px;
+  }
+}

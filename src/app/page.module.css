@@ -1,0 +1,94 @@
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: #333;
+}
+
+.page h1 {
+  font-size: 2.5rem;
+  color: #0070f3; /* Cor primária moderna */
+  margin-bottom: 10px;
+  border-bottom: 2px solid #eaeaea;
+  padding-bottom: 10px;
+}
+
+.page p {
+  font-size: 1.1rem;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.cardsWrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid #eaeaea;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  object-fit: contain; /* Garante que a imagem inteira seja visível */
+  aspect-ratio: 2 / 3; /* Proporção comum de capa de livro */
+  background-color: #ffffff; /* Preenche o espaço vazio com branco */
+  border-bottom: 1px solid #eaeaea;
+}
+
+.card h2 {
+  font-size: 1.2rem;
+  margin: 15px 15px 5px 15px;
+  color: #333;
+  font-weight: 600;
+}
+
+.card p {
+  font-size: 0.9rem;
+  color: #999;
+  margin: 0 15px 15px 15px;
+}
+
+.galleryButton {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background-color: #0070f3;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: background-color 0.3s ease, transform 0.1s ease;
+  box-shadow: 0 4px 12px rgba(0, 112, 243, 0.3);
+}
+
+.galleryButton:hover {
+  background-color: #005bb5;
+  transform: translateY(-1px);
+}
+
+.featuredTitle {
+  margin-bottom: 0 !important; /* Remove a margem inferior padrão para alinhamento */
+}
+
+.headerRow {
+  display: flex;
+  justify-content: space-between; /* Empurra os itens para as extremidades */
+  align-items: center; /* Alinha verticalmente o texto e o botão */
+  margin-bottom: 30px; /* Espaçamento entre o cabeçalho e os cards */
+}
